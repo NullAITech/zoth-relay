@@ -20,7 +20,7 @@
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/zoth-relay.git
+git clone https://github.com/NullAITech/zoth-relay.git
 cd zoth-relay
 sudo ./install.sh --with-cloudflared
 sudo zoth-relay agent add hermes --profile dev
@@ -157,7 +157,7 @@ zoth-relay --help     # exit 0
 zoth-relay --json     # exit 0
 ```
 
-**Zoth Studio route.** https://zoth.nullai.tech/tools/zoth-relay
+**Zoth Studio route.** https://zoth.tech/tools/zoth-relay
 
 _Verified 2026-11-15 across the three install surfaces (`/usr/local/bin`, `~/.local/bin`, `zoth-os/config/includes.chroot/usr/local/bin`)._
 
@@ -167,4 +167,4 @@ _Verified 2026-11-15 across the three install surfaces (`/usr/local/bin`, `~/.lo
 - **Open Access**: 100% free and open-source with zero paywalls or feature gates.
 - **Support**: [Buy Us a Coffee via Stripe](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) · **Solana Tip Address**: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`
 
-Engineered by **Neal Frazier Tech (@1nc0gn30)** ([GitHub (zoth-relay)](https://github.com/1nc0gn30/zoth-relay)) · [NullAI Platform](https://nullai.tech) · [Zoth Studio](https://zoth.nullai.tech)
+Engineered by **Neal Frazier Tech (@1nc0gn30)** ([GitHub (zoth-relay)](https://github.com/NullAITech/zoth-relay)) · [NullAI Platform](https://nullai.tech) · [Zoth Studio](https://zoth.tech)
